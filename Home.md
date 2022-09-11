@@ -1,1 +1,5 @@
-Welcome to the GNN-Math wiki!
+This page is about updates, general ideas, progress on the code, and reports. 
+
+***
+
+
