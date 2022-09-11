@@ -1,1 +1,0 @@
-This is an abstract of the project on GNN and CO.
