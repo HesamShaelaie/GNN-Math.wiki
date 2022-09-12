@@ -1,4 +1,4 @@
-# Needed file to generate data:
+# Required files to generate data:
 
 1. data.py
 2. arg_pars.py

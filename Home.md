@@ -1,6 +1,6 @@
 Important problems:
 
-1. Mathematical model
+1. [Mathematical model](https://github.com/HesamShaelaie/GNN-Math/wiki/Mathematical-Model)
 2. [Generating Data](https://github.com/HesamShaelaie/GNN-Math/wiki/GeneratingData)
 3. Result of Generated Data
 4. Input Data from Yue
