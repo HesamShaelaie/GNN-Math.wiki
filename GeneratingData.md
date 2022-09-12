@@ -1,4 +1,4 @@
-Needed file to generate data:
+# Needed file to generate data:
 
 1. data.py
 2. arg_pars.py
@@ -12,6 +12,7 @@ you need to put the file in one folder and run the following code:
 ```
 ***
 
+# Argements and inputs
 
 Table of the variables and argument of the funtion is provided bellow:
 
@@ -32,7 +33,15 @@ You can change default values by the following command:
 >> python3 data.py -tn 20 -d1 12 -d2 14 -sr 5 -f1 0.4 -f2 0.5 -ti 5
 ```
 
-output:
+You can use the help to get brief information on each arg:
+```
+>> python3 data.py -h
+```
+
+
+
+# Outputs:
+
 ```
 =========================================================
 =========================================================
@@ -42,11 +51,8 @@ Namespace(N=20, D1=12, D2=14, SR=5, Fr=0.4, Cn=0.3, TI=5)
 
 Press y to continue and any other key to exit!
 ```
-You can use the help to get brief information on each arg:
-```
->> python3 data.py -h
-```
-You will find the generated data in the folder "GNNINPUT". Input data are named by increasing integer values, but you can find detailed information on each file in the "GeneralInfo.txt".
+
+You will find the generated data are in format of pickle file in the folder "GNNINPUT". Output data are named by increasing integer values, but you can find detail of each one in the "GeneralInfo.txt".
 
 Content of each pickle is a dictionary with keys of
 
