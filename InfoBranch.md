@@ -2,7 +2,7 @@
     gitGraph
        commit
        commit
-
+       commit
        branch develop
        commit
        commit
