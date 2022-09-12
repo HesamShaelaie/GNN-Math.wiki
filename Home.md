@@ -3,9 +3,10 @@ Important problems:
 1. Mathematical model
 2. Generating Data
 3. Result of Generated Data
-2. Input Data from Yue
-3. Result on table
-5. Result on the map
+4. Input Data from Yue
+5. Result on table
+6. Result on the map
+
 ***
 
 Coding information:
@@ -14,5 +15,6 @@ Coding information:
       * [Diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
       * [mermaid](https://github.com/mermaid-js/mermaid/blob/develop/docs/examples.md)
 3. [Code issues]()
+4. [test]()
 
 
