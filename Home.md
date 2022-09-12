@@ -9,8 +9,10 @@ Important problems:
 ***
 
 Coding information:
-1. [Info on the branches]()
-2. [How to write in Github](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+1. [Info on the branches](https://github.com/HesamShaelaie/GNN-Math/wiki/InfoBranch)
+2. How to write in Github:
+      * [Diagrams](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
+      * [mermaid](https://github.com/mermaid-js/mermaid/blob/develop/docs/examples.md)
 3. [Code issues]()
 
 
