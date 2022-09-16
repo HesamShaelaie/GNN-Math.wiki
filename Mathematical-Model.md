@@ -24,7 +24,10 @@ This means we have $QP$ since we have $n^2$ quadratic terms in the objective fun
 
 ![image](https://user-images.githubusercontent.com/70237452/190633590-75c3027e-c72e-492f-8a35-417b96b05258.png)
 
-and 
-* 
+# Problem with the objective function
+
+* $min - Z_i^\prime Z_i$
+
+
 
 
