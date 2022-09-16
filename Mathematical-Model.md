@@ -26,7 +26,10 @@ This means we have $QP$ since we have $n^2$ quadratic terms in the objective fun
 
 # Problem with the objective function
 
-* $min - Z_i^\prime Z_i$
+* $\min - Z_i^\prime Z_i = \min-\sum_{j}Z'_{ij}Z_{ij}$
+* As you can see, $Z_i$ and $Z_i^\prime$ are not binary anymore thus, the inner multiplication is not a good target
+* We change it to the $\min ||Z_i - Z_i^\prime||$
+
 
 
 
