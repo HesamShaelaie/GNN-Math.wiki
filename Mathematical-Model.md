@@ -24,12 +24,31 @@ This means we have $QP$ since we have $n^2$ quadratic terms in the objective fun
 
 ![image](https://user-images.githubusercontent.com/70237452/190633590-75c3027e-c72e-492f-8a35-417b96b05258.png)
 
-# Problem with the objective function
+## Problem with the objective function
 
 * $\min - Z_i^\prime Z_i$ = $\min-\sum_{j}Z_{ij}^\prime Z_{ij}$
-* As you can see, $Z_i$ and $Z_i^\prime$ are not binary anymore thus, the inner multiplication is not a good target
+* As you can see, $Z_i$ and $Z_i^\prime$ are not binary anymore thus, the inner product is not a good option
 * We change it to the $\min ||Z_i - Z_i^\prime||$
 
+## Connectivity constraint
+We can have the connectivity constraint from the following mathematical inequality
+
+$$\sum_{i\in \Gamma, j\in N\backslash \Gamma} y_{ij} \geq 1, \forall \Gamma \subset N$$
+
+* $\Gamma$ is any subset of the original graph with a size greater than 1
+* The concept of connectivity comes from connecting any subset $\Gamma$ to the rest of the graph with at least one edge; this concept has a problem. The above constraint considers only undirected graphs. 
+* For the directed graph, we need some assumptions; one of the easiest ones is
+
+one for going out
+$$\sum_{i\in \Gamma, j\in N\backslash \Gamma} y_{ij} \geq 1, \forall \Gamma \subset N$$
+one for coming in
+$$\sum_{j\in \Gamma, i\in N\backslash \Gamma} y_{ij} \geq 1, \forall \Gamma \subset N$$
+
+
+
+![WithConnectivityC](https://user-images.githubusercontent.com/70237452/190649712-b68d88ad-1f8a-4db7-a801-04334a451273.png)
+
+![WithoutConnectivityC](https://user-images.githubusercontent.com/70237452/190649730-9e51b7c4-9cc5-44b6-bafa-cc4e1446f239.png)
 
 
 
