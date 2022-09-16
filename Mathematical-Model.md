@@ -45,6 +45,19 @@ one for coming in
 $$\sum_{j\in \Gamma, i\in N\backslash \Gamma} y_{ij} \geq 1, \forall \Gamma \subset N$$
 
 
+## Connectivity constraints on a picture:
+
+Nodes:
+1. square = center
+2. blue circles = nodes in the optimization
+3. blue circles with red border = nodes in the optimal solution
+4. gray circles nodes that are not in the optimization (there are in the problem but in optimization, since we cannot reach them from the central node)
+
+Edges:
+1. gray -> not used in the optimization
+2. black -> used in optimization
+3. red -> used in the optimal solution
+
 
 ![WithConnectivityC](https://user-images.githubusercontent.com/70237452/190649712-b68d88ad-1f8a-4db7-a801-04334a451273.png)
 
