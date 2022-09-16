@@ -1,4 +1,4 @@
-We started with the 
+# Starting point
 
 ![image](https://user-images.githubusercontent.com/70237452/190627512-2b481ac1-5aed-4433-80e4-0c2cf9dd0085.png)
 
@@ -9,9 +9,8 @@ with
 * $X$ with a dimension of $n\times d_1$
 * $\theta$ with a dimension of $d_1\times d_2$
 
-***
 
-Have a deeper look at the objective function:
+# deeper look at the objective function
 
 ![image](https://user-images.githubusercontent.com/70237452/190630118-0b0a7613-e4b2-475d-bf9d-c42db155fe5a.png)
 
@@ -21,5 +20,11 @@ This means we have $QP$ since we have $n^2$ quadratic terms in the objective fun
 
 
 
+# Model in the proposal
+
+![image](https://user-images.githubusercontent.com/70237452/190633590-75c3027e-c72e-492f-8a35-417b96b05258.png)
+
+and 
+* 
 
 
