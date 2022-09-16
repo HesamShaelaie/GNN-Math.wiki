@@ -58,9 +58,10 @@ Edges:
 2. black -> used in optimization
 3. red -> used in the optimal solution
 
-
+With connectivity constraints:
 ![WithConnectivityC](https://user-images.githubusercontent.com/70237452/190649712-b68d88ad-1f8a-4db7-a801-04334a451273.png)
 
+Without connectivity constraints:
 ![WithoutConnectivityC](https://user-images.githubusercontent.com/70237452/190649730-9e51b7c4-9cc5-44b6-bafa-cc4e1446f239.png)
 
 
