@@ -56,7 +56,7 @@ The result:
 
 ![image (2)](https://user-images.githubusercontent.com/70237452/190836736-291edd6c-a1ec-41e9-90b7-097c2e586cdd.png)
 
-As you can see, the connectivity constraint tries to connect all the nodes to the hub, which does not make sense.
+As you can see, the connectivity constraint tries to connect all the nodes to the hub, which does not make sense for the traffic. 
 
 
 Nodes:
