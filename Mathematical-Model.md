@@ -46,6 +46,18 @@ $$\sum_{j\in \Gamma, i\in N\backslash \Gamma} y_{ij} \geq 1, \forall \Gamma \sub
 
 
 ## Connectivity constraints on a picture:
+We started to solve the problem in generated data, and the result was as follows
+
+Input data:
+
+![image (1)](https://user-images.githubusercontent.com/70237452/190836723-953bfe9f-0d75-494f-bff0-4afc0c562668.png)
+
+The result:
+
+![image (2)](https://user-images.githubusercontent.com/70237452/190836736-291edd6c-a1ec-41e9-90b7-097c2e586cdd.png)
+
+As you can see, the connectivity constraint tries to connect all the nodes to the hub, which does not make sense.
+
 
 Nodes:
 1. square = center
