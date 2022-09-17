@@ -36,7 +36,7 @@ problem with $A^5$
 1. $A^m$ is not going to be zero and one anymore. Thus we need to make it a binary matrix. One easy fix for this problem is using $a^m_{ij}>0$ then $a^m_{ij}=1$, but by this act, we are losing some important data. 
 2. In case we are using $A$ in obj, the $Y_{ij}=1$ means one direct edge between $i$ and $j$, but in the case, we are using $A^m$ and $Y_{ij}=1$, we cannot say there is a direct edge between the node $i$ and $j$. This brings two problem
    * How do we show the edge on the map?
-   * How do put restrictions on the number of edges has been used for the problem? Since $Y_ij$ is not going to show the direct edge anymore. 
+   * How do put restrictions on the number of edges has been used for the problem? Since $Y_{ij}$ is not going to show the direct edge anymore. 
 
 
 
