@@ -2,7 +2,7 @@ Important problems:
 
 1. [Mathematical model](https://github.com/HesamShaelaie/GNN-Math/wiki/Mathematical-Model)
 2. [Generating Data](https://github.com/HesamShaelaie/GNN-Math/wiki/GeneratingData)
-3. Idea of $A^m = A^1 + A^2 + \dots + A^m$ and its problems
+3. [Idea of $A^m = A^1 + A^2 + \dots + A^m$ and its problems](https://github.com/HesamShaelaie/GNN-Math/wiki/AdjacencyMatrix)
 4. Input Data from Yue
 5. Result on the map
 
