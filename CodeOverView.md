@@ -1,0 +1,1 @@
+Here I am talking about my code. It is a kinda reminder of what is happening inside the code. 
