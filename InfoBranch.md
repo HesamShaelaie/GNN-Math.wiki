@@ -13,7 +13,7 @@
 ```
 
 ---
-So we have the $Y^2XT$ and $Z^wXT$ and the dimension of the them are 
+So we have the $Y^2XT$ and $Z^2XT$ and the dimension of the them are 
 
 * Y: $n$ by $n$
 * A: $n$ by $n$
