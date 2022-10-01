@@ -25,7 +25,7 @@ In order to find out about the prediction of the SGNN on the one or more nodes w
 
 $$\sum_{i \in I}\sum_{j\in d_2} Z_{ij} $$
 
-$Z$ is a matrix with size of $n$ by $d_2$ and for each node we have the prediction of $Z_i$ which is a vector of size $1 \times d_2$. $I$ is the subset of the original nodes. 
+$Z$ is a matrix with size of $n$ by $d_2$ and for each node we have the prediction of $Z_i$ which is a vector of size $1 \times d_2$ and $I$ is the subset of the original nodes. 
 
 
 
